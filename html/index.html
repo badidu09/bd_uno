@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uno FiveM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div id="app" style="display: none;">
+        
+
+        <div id="lobby-screen" class="screen">
+            <div class="lobby-container glass-panel">
+                <h1>Salle d'attente UNO</h1>
+                <ul id="player-list"></ul>
+                <div class="buttons">
+                    <button id="btn-start" class="btn primary">Lancer la partie</button>
+                    <button id="btn-leave-lobby" class="btn danger">Quitter</button>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="game-screen" class="screen" style="display: none;">
+            
+            <div class="game-info glass-panel">
+                <div id="turn-indicator">Au tour de : <span>...</span></div>
+                <div id="active-color-indicator">Couleur active : <span class="color-box"></span></div>
+                <button id="btn-leave-game" class="btn danger small">Quitter</button>
+            </div>
+
+            <div class="table-3d-wrapper">
+                <div class="table-surface">
+                    <div class="deck-area">
+                        <div id="draw-deck" class="card card-back"></div>
+                        <div id="discard-pile" class="card"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="player-hand-container">
+                <div class="hand-actions">
+                    <button id="btn-uno" class="btn alert">UNO !</button>
+                </div>
+                <div id="my-hand" class="cards-hand"></div>
+            </div>
+            
+
+            <div id="color-picker" class="modal glass-panel" style="display: none;">
+                <h3>Choisissez une couleur</h3>
+                <div class="colors">
+                    <div class="color-btn" data-color="0" style="background: #E52521;"></div>
+                    <div class="color-btn" data-color="1" style="background: #F8DA1C;"></div>
+                    <div class="color-btn" data-color="2" style="background: #47B04A;"></div>
+                    <div class="color-btn" data-color="3" style="background: #0087CE;"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
